@@ -1,0 +1,12 @@
+/* ===== Variabel warna: ganti di sini untuk mengubah tema ===== */
+:root {
+  --bg: #0f172a;
+  --bg-alt: #131d33;
+  --card: #1e293b;
+  --border: #334155;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-2: #818cf8;
+  --radius: 16px;
+}
