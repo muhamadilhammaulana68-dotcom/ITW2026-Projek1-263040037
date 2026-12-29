@@ -66,7 +66,6 @@ nav a:focus-visible {
   background: var(--card);
   color: var(--accent);
 }
-
 /* ===== Umum ===== */
 section {
   padding: 80px max(20px, calc((100% - 1100px) / 2));
@@ -287,3 +286,15 @@ footer {
     padding: 22px;
   }
 }
+
+#menu-toggle, .hamburger { display: none; }
+
+@media (max-width: 768px) {
+  #menu-toggle { display: block; position: absolute; opacity: 0; }
+  .hamburger { display: block; cursor: pointer; font-size: 2rem; }
+  #menu-toggle:focus-visible + .hamburger { outline: 2px solid; }
+
+  nav ul { display: none; }
+  #menu-toggle:checked ~ ul { display: flex; flex-direction: column; }
+}
+
