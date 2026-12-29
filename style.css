@@ -287,7 +287,8 @@ footer {
   }
 }
 
-#menu-toggle, .hamburger { display: none; }
+#menu-toggle,
+.hamburger { display: none; }
 
 @media (max-width: 768px) {
   #menu-toggle { display: block; position: absolute; opacity: 0; }
