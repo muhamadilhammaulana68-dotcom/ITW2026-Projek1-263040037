@@ -67,4 +67,223 @@ nav a:focus-visible {
   color: var(--accent);
 }
 
+/* ===== Umum ===== */
+section {
+  padding: 80px max(20px, calc((100% - 1100px) / 2));
+}
 
+h2 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+  text-align: center;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  margin: 10px auto 0;
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+
+/* ===== About ===== */
+#about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  text-align: center;
+  background: radial-gradient(circle at top, #1e3a5f 0%, var(--bg) 65%);
+}
+
+.profile-image {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 24px;
+  border: 4px solid var(--accent);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  box-shadow: 0 0 40px rgba(56, 189, 248, 0.35);
+}
+
+#about h1 {
+  margin-bottom: 12px;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1.2;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+#about p {
+  max-width: 560px;
+  color: var(--muted);
+  font-size: 1.15rem;
+}
+
+/* ===== Skills ===== */
+#skills {
+  background: var(--bg-alt);
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+}
+
+.skills-list li {
+  min-width: 160px;
+  padding: 20px 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.skills-list li:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+}
+
+/* ===== Projects ===== */
+#projects > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 28px;
+}
+
+#projects article {
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+}
+
+#projects article:hover {
+  transform: translateY(-8px);
+  border-color: var(--accent);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.4);
+}
+
+#projects img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+}
+
+#projects h3 {
+  margin: 20px 22px 8px;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  color: var(--accent);
+}
+
+#projects p {
+  margin: 0 22px 24px;
+  color: var(--muted);
+}
+
+/* ===== Contact ===== */
+#contact {
+  background: var(--bg-alt);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 32px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+label {
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font: inherit;
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+}
+
+button {
+  padding: 14px;
+  background: linear-gradient(90deg, var(--accent), var(--accent-2));
+  color: var(--bg);
+  border: none;
+  border-radius: 10px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+/* ===== Footer ===== */
+footer {
+  padding: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ===== HP ===== */
+@media (max-width: 600px) {
+  section {
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+
+  .profile-image {
+    width: 160px;
+    height: 160px;
+  }
+
+  nav a {
+    padding: 6px 12px;
+  }
+
+  form {
+    padding: 22px;
+  }
+}
